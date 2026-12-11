@@ -1,0 +1,48 @@
+{
+  "i3dgs": {
+    "url": "https://github.com/graphdeco-inria/i3dgs",
+    "commit": "cf4d5b9762359a1d6de76fb9abf7b3dc764c1a42"
+  },
+  "depth-anything-3": {
+    "url": "https://github.com/ByteDance-Seed/Depth-Anything-3",
+    "commit": "40674546e40144452ec93035ac77d762f4b5d16f"
+  },
+  "megaloc": {
+    "url": "https://github.com/gmberton/MegaLoc",
+    "commit": "5fe0dd697c4a70ba3e23607f6716ab3c606b16db"
+  },
+  "da3_weights": {
+    "repo": "depth-anything/DA3-BASE",
+    "revision": "f4a6c9b3c95e41c82048423d3493a81ec3fa810e",
+    "filename": "model.safetensors",
+    "bytes": 541518028,
+    "sha256": "e01067dc1659613083d9145a9a2547ccdbe6ccbbf83c4fe7b3e8a4e2bdae78b5"
+  },
+  "vggt": {
+    "url": "https://github.com/facebookresearch/vggt",
+    "commit": "a288dd0f14786c93483e45524328726ab7b1b4ce"
+  },
+  "gaussian-splatting": {
+    "url": "https://github.com/graphdeco-inria/gaussian-splatting",
+    "commit": "54c035f7834b564019656c3e3fcc3646292f727d"
+  },
+  "course_data": {
+    "sha256": "29132c521880783c6e0fe7149503955bf8430a4ebe8a632f8b236abf9900491f"
+  },
+  "vggt_weights": {
+    "repo": "facebook/VGGT-1B",
+    "revision": "860abec7937da0a4c03c41d3c269c366e82abdf9",
+    "filename": "model.pt",
+    "bytes": 5026874952,
+    "sha256": "d15bf50a8615c8225ed48b51ea5cac673d82442ec0309036df555a053253afe0"
+  },
+  "vggt_omega_weights": {
+    "provider": "modelscope",
+    "repo": "facebook/VGGT-Omega",
+    "revision": "40b83ae0801ec4f55144a23cc85fda35c1915881",
+    "filename": "vggt_omega_1b_416_reproduce.pt",
+    "bytes": 4576703488,
+    "sha256": "e900833330eb0e570e10543e6108d0dd704fa7c8dbc32738a645987875298896",
+    "variant": "416 reproduction checkpoint"
+  }
+}

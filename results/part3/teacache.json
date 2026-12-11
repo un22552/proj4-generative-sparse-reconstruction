@@ -1,0 +1,406 @@
+{
+  "off": {
+    "clips": {
+      "early": {
+        "generation_seconds": 748.3288251720369,
+        "inference_seconds": 593.1873813048005,
+        "denoising_seconds": 433.6839375,
+        "full_block_passes": 50,
+        "forward_calls": 50,
+        "packing_seconds": 5.959088319912553,
+        "original_parity": {
+          "exact_pngs": 49,
+          "target_mae_rgb8": 0,
+          "target_max_rgb8": 0
+        }
+      },
+      "middle": {
+        "generation_seconds": 725.9358990564942,
+        "inference_seconds": 583.2467387206852,
+        "denoising_seconds": 433.57384375,
+        "full_block_passes": 50,
+        "forward_calls": 50,
+        "packing_seconds": 5.7082787193357944,
+        "original_parity": {
+          "exact_pngs": 49,
+          "target_mae_rgb8": 0,
+          "target_max_rgb8": 0
+        }
+      },
+      "late": {
+        "generation_seconds": 730.8124317936599,
+        "inference_seconds": 592.1181650813669,
+        "denoising_seconds": 433.4196875,
+        "full_block_passes": 50,
+        "forward_calls": 50,
+        "packing_seconds": 5.907955637201667,
+        "original_parity": {
+          "exact_pngs": 49,
+          "target_mae_rgb8": 0,
+          "target_max_rgb8": 0
+        }
+      }
+    },
+    "timing": {
+      "generation_seconds": 2205.077156022191,
+      "inference_seconds": 1768.5522851068527,
+      "denoising_seconds": 1300.6774687500001,
+      "full_block_passes": 150,
+      "forward_calls": 150,
+      "packing_seconds": 17.575322676450014,
+      "training_seconds": 262.25560851581395,
+      "generation_to_trained_model_seconds": 2484.908087214455
+    },
+    "means": {
+      "train_only_sim3": {
+        "psnr": 23.644876565604374,
+        "ssim": 0.7775723553937057,
+        "lpips": 0.1891816930524234
+      },
+      "fixed_after100": {
+        "psnr": 26.95639207116489,
+        "ssim": 0.8762410801032494,
+        "lpips": 0.163583111724463
+      }
+    },
+    "delta_from_archived": {
+      "train_only_sim3": {
+        "psnr": -0.0003377059410354377,
+        "ssim": -0.0000024421461697343716,
+        "lpips": 0.000005753158495352961
+      },
+      "fixed_after100": {
+        "psnr": -0.00038742854677309424,
+        "ssim": -0.000004966505642522989,
+        "lpips": 0.00001307603870998042
+      }
+    }
+  },
+  "tea010": {
+    "clips": {
+      "early": {
+        "generation_seconds": 624.3137140832841,
+        "inference_seconds": 485.04021897912025,
+        "denoising_seconds": 294.9883125,
+        "full_block_passes": 34,
+        "forward_calls": 50,
+        "packing_seconds": 5.885657845064998,
+        "original_parity": {
+          "exact_pngs": 0,
+          "target_mae_rgb8": 0.8315060154921343,
+          "target_max_rgb8": 20
+        }
+      },
+      "middle": {
+        "generation_seconds": 577.2293747514486,
+        "inference_seconds": 435.1787467878312,
+        "denoising_seconds": 294.80390625,
+        "full_block_passes": 34,
+        "forward_calls": 50,
+        "packing_seconds": 5.863993126899004,
+        "original_parity": {
+          "exact_pngs": 0,
+          "target_mae_rgb8": 0.9475246092089179,
+          "target_max_rgb8": 55
+        }
+      },
+      "late": {
+        "generation_seconds": 597.9650313667953,
+        "inference_seconds": 459.87813286297023,
+        "denoising_seconds": 295.14140625,
+        "full_block_passes": 34,
+        "forward_calls": 50,
+        "packing_seconds": 5.9117428455501795,
+        "original_parity": {
+          "exact_pngs": 0,
+          "target_mae_rgb8": 0.8583774696401998,
+          "target_max_rgb8": 122
+        }
+      }
+    },
+    "timing": {
+      "generation_seconds": 1799.508120201528,
+      "inference_seconds": 1380.0970986299217,
+      "denoising_seconds": 884.9336250000001,
+      "full_block_passes": 102,
+      "forward_calls": 150,
+      "packing_seconds": 17.66139381751418,
+      "training_seconds": 232.47731987014413,
+      "generation_to_trained_model_seconds": 2049.6468338891864
+    },
+    "means": {
+      "train_only_sim3": {
+        "psnr": 23.64442264293802,
+        "ssim": 0.7775696310503729,
+        "lpips": 0.18931635895679738
+      },
+      "fixed_after100": {
+        "psnr": 26.955764310113317,
+        "ssim": 0.8762320064265152,
+        "lpips": 0.16372889918756897
+      }
+    },
+    "delta_from_archived": {
+      "train_only_sim3": {
+        "psnr": -0.0007916286073879064,
+        "ssim": -0.0000051664895025504975,
+        "lpips": 0.0001404190628693236
+      },
+      "fixed_after100": {
+        "psnr": -0.00101518959834479,
+        "ssim": -0.00001404018237671778,
+        "lpips": 0.00015886350181595899
+      }
+    }
+  },
+  "tea015": {
+    "clips": {
+      "early": {
+        "generation_seconds": 543.5286079160869,
+        "inference_seconds": 383.2861567363143,
+        "denoising_seconds": 234.946765625,
+        "full_block_passes": 27,
+        "forward_calls": 50,
+        "packing_seconds": 4.903715014457703,
+        "original_parity": {
+          "exact_pngs": 0,
+          "target_mae_rgb8": 0.8939911719082164,
+          "target_max_rgb8": 34
+        }
+      },
+      "middle": {
+        "generation_seconds": 528.4579780902714,
+        "inference_seconds": 402.6469882465899,
+        "denoising_seconds": 234.531234375,
+        "full_block_passes": 27,
+        "forward_calls": 50,
+        "packing_seconds": 4.875446245074272,
+        "original_parity": {
+          "exact_pngs": 0,
+          "target_mae_rgb8": 1.0371824511054422,
+          "target_max_rgb8": 93
+        }
+      },
+      "late": {
+        "generation_seconds": 504.3313313089311,
+        "inference_seconds": 387.20483755879104,
+        "denoising_seconds": 235.0183125,
+        "full_block_passes": 27,
+        "forward_calls": 50,
+        "packing_seconds": 5.560015745460987,
+        "original_parity": {
+          "exact_pngs": 0,
+          "target_mae_rgb8": 0.9942862582044537,
+          "target_max_rgb8": 67
+        }
+      }
+    },
+    "timing": {
+      "generation_seconds": 1576.3179173152894,
+      "inference_seconds": 1173.1379825416952,
+      "denoising_seconds": 704.4963125,
+      "full_block_passes": 81,
+      "forward_calls": 150,
+      "packing_seconds": 15.339177004992962,
+      "training_seconds": 243.20970905013382,
+      "generation_to_trained_model_seconds": 1834.8668033704162
+    },
+    "means": {
+      "train_only_sim3": {
+        "psnr": 23.643385360980854,
+        "ssim": 0.7775183083682224,
+        "lpips": 0.18941876770093524
+      },
+      "fixed_after100": {
+        "psnr": 26.9540566345741,
+        "ssim": 0.8761804307329244,
+        "lpips": 0.1638271184316997
+      }
+    },
+    "delta_from_archived": {
+      "train_only_sim3": {
+        "psnr": -0.0018289105645550308,
+        "ssim": -0.00005648917165301803,
+        "lpips": 0.00024282780700718432
+      },
+      "fixed_after100": {
+        "psnr": -0.0027228651375601487,
+        "ssim": -0.0000656158759675396,
+        "lpips": 0.0002570827459466851
+      }
+    },
+    "relative_to_off": {
+      "metric_delta": {
+        "train_only_sim3": {
+          "psnr": -0.001491204623519593,
+          "ssim": -0.00005404702548328366,
+          "lpips": 0.00023707464851183135
+        },
+        "fixed_after100": {
+          "psnr": -0.0023354365907870545,
+          "ssim": -0.000060649370325016605,
+          "lpips": 0.0002440067072367047
+        }
+      },
+      "seconds_saved": {
+        "denoising_seconds": 596.1811562500001,
+        "generation_seconds": 628.7592387069017,
+        "generation_to_trained_model_seconds": 650.0412838440388
+      },
+      "speedup": {
+        "denoising_seconds": 1.8462516349225035,
+        "generation_seconds": 1.3988784443799096,
+        "generation_to_trained_model_seconds": 1.354271646666666
+      }
+    },
+    "relative_to_tea010": {
+      "metric_delta": {
+        "train_only_sim3": {
+          "psnr": -0.0010372819571671243,
+          "ssim": -0.000051322682150467536,
+          "lpips": 0.00010240874413786072
+        },
+        "fixed_after100": {
+          "psnr": -0.0017076755392153586,
+          "ssim": -0.000051575693590821814,
+          "lpips": 0.00009821924413072614
+        }
+      },
+      "seconds_saved": {
+        "denoising_seconds": 180.43731250000008,
+        "generation_seconds": 223.1902028862387,
+        "generation_to_trained_model_seconds": 214.78003051877022
+      },
+      "speedup": {
+        "denoising_seconds": 1.2561224371206343,
+        "generation_seconds": 1.1415895869954746,
+        "generation_to_trained_model_seconds": 1.1170548347837819
+      }
+    }
+  },
+  "tea020": {
+    "clips": {
+      "early": {
+        "generation_seconds": 459.3277151044458,
+        "inference_seconds": 342.5913647636771,
+        "denoising_seconds": 182.508875,
+        "full_block_passes": 21,
+        "forward_calls": 50,
+        "packing_seconds": 5.434427423402667,
+        "original_parity": {
+          "exact_pngs": 0,
+          "target_mae_rgb8": 1.0645508020102572,
+          "target_max_rgb8": 49
+        }
+      },
+      "middle": {
+        "generation_seconds": 515.546395342797,
+        "inference_seconds": 393.41548040136695,
+        "denoising_seconds": 184.215984375,
+        "full_block_passes": 21,
+        "forward_calls": 50,
+        "packing_seconds": 5.216626109555364,
+        "original_parity": {
+          "exact_pngs": 0,
+          "target_mae_rgb8": 1.3319521534199616,
+          "target_max_rgb8": 115
+        }
+      },
+      "late": {
+        "generation_seconds": 457.24447835050523,
+        "inference_seconds": 324.90083119273186,
+        "denoising_seconds": 182.866203125,
+        "full_block_passes": 21,
+        "forward_calls": 50,
+        "packing_seconds": 5.315814085304737,
+        "original_parity": {
+          "exact_pngs": 0,
+          "target_mae_rgb8": 1.1542699904668898,
+          "target_max_rgb8": 101
+        }
+      }
+    },
+    "timing": {
+      "generation_seconds": 1432.118588797748,
+      "inference_seconds": 1060.907676357776,
+      "denoising_seconds": 549.5910625,
+      "full_block_passes": 63,
+      "forward_calls": 150,
+      "packing_seconds": 15.966867618262768,
+      "training_seconds": 207.63434397429228,
+      "generation_to_trained_model_seconds": 1655.7198003903031
+    },
+    "means": {
+      "train_only_sim3": {
+        "psnr": 23.642884096606025,
+        "ssim": 0.7775029254370722,
+        "lpips": 0.1895243704319
+      },
+      "fixed_after100": {
+        "psnr": 26.95274433925234,
+        "ssim": 0.8761498919848738,
+        "lpips": 0.1639345118454818
+      }
+    },
+    "delta_from_archived": {
+      "train_only_sim3": {
+        "psnr": -0.0023301749393844773,
+        "ssim": -0.00007187210280323875,
+        "lpips": 0.00034843053797195545
+      },
+      "fixed_after100": {
+        "psnr": -0.004035160459320508,
+        "ssim": -0.00009615462401812991,
+        "lpips": 0.0003644761597287882
+      }
+    },
+    "relative_to_off": {
+      "metric_delta": {
+        "train_only_sim3": {
+          "psnr": -0.0019924689983490396,
+          "ssim": -0.00006942995663350437,
+          "lpips": 0.0003426773794766025
+        },
+        "fixed_after100": {
+          "psnr": -0.003647731912547414,
+          "ssim": -0.00009118811837560692,
+          "lpips": 0.0003514001210188078
+        }
+      },
+      "seconds_saved": {
+        "denoising_seconds": 751.0864062500001,
+        "generation_seconds": 772.958567224443,
+        "generation_to_trained_model_seconds": 829.1882868241519
+      },
+      "speedup": {
+        "denoising_seconds": 2.366627766531411,
+        "generation_seconds": 1.5397308388220388,
+        "generation_to_trained_model_seconds": 1.5008023015903338
+      }
+    },
+    "relative_to_tea010": {
+      "metric_delta": {
+        "train_only_sim3": {
+          "psnr": -0.0015385463319965709,
+          "ssim": -0.00006670561330068825,
+          "lpips": 0.00020801147510263185
+        },
+        "fixed_after100": {
+          "psnr": -0.003019970860975718,
+          "ssim": -0.00008211444164141213,
+          "lpips": 0.00020561265791282923
+        }
+      },
+      "seconds_saved": {
+        "denoising_seconds": 335.3425625000001,
+        "generation_seconds": 367.38953140378,
+        "generation_to_trained_model_seconds": 393.92703349888325
+      },
+      "speedup": {
+        "denoising_seconds": 1.6101674233466998,
+        "generation_seconds": 1.2565356907434604,
+        "generation_to_trained_model_seconds": 1.2379188999286128
+      }
+    }
+  }
+}

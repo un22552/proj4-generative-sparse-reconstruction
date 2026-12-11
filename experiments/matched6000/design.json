@@ -1,0 +1,31 @@
+{
+  "scenes": [
+    "dl3dv-2",
+    "re10k-1",
+    "waymo-405841"
+  ],
+  "seed": 42,
+  "round1": 3000,
+  "total": 6000,
+  "segments": [
+    "early",
+    "middle",
+    "late"
+  ],
+  "refresh_segment": "middle",
+  "branches": {
+    "raw": "Original CEF renders as targets throughout. No generated pixels.",
+    "fixed": "Round 1 GSFixer targets throughout.",
+    "refresh": "Same round 1 checkpoint and Adam as fixed. Regenerate the middle trajectory from this checkpoint. Keep both outside trajectories fixed."
+  },
+  "source": "Frozen Part 2 CEF point cloud, poses, intrinsics, active Gaussian mask union and original course split per scene.",
+  "sampling": "Each update samples one training RGB and one trajectory/interior-frame pair. Block-balanced, logged once per scene, replayed for every arm. The same real photometric loss, real hinge, pooled auxiliary L1 and LPIPS, learning rates, mask and VGG backbone for every arm.",
+  "evaluation": "Fixed endpoints 0, 3000, 6000. Both train-only Sim(3) and previously fixed 100-step cameras. All test names and a second original-RGB de-duplicated train/validation-disjoint subset. No per-scene extra pose or appearance correction. No adaptive stopping.",
+  "generation": "49 frames per trajectory, seed 42, 50 DDIM steps, guidance scale 6.0. Same captions, canvas and training RGB endpoints as original. Square images use the whole canvas; wide Waymo uses the two original overlapping road tiles.",
+  "comparisons": [
+    "Fixed minus raw estimates the effect of repairing the auxiliary views at equal optimizer steps.",
+    "Refresh minus fixed estimates the effect of updating the middle trajectory's generated targets after round 1 from exactly the same trained state.",
+    "External BRPO v1 has 6000 scene updates with its own front end and per-update cost. GSFixer at 30000 is a separate full-budget reference. Saved generator time and warm starts are not charged as zero compute."
+  ],
+  "examples": "Test images at indices n//4, n//2 and 3*n//4, fixed before scoring."
+}

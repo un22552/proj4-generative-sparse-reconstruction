@@ -1,0 +1,11 @@
+{
+  "torch": "2.5.1+cu121",
+  "torchvision": "0.20.1+cu121",
+  "numpy": "1.26.4",
+  "Pillow": "11.0.0",
+  "plyfile": "1.1.2",
+  "lpips": "0.1.4",
+  "scipy": "1.14.1",
+  "matplotlib": "3.10.9",
+  "note": "opencv-python and open3d distribution metadata not found in this environment; runtime overlay supplies additional dependencies."
+}

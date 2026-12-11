@@ -1,0 +1,27 @@
+{
+  "scene": "KITTI-07",
+  "seed": 42,
+  "views": 180,
+  "protocol": "Shared BRPO 7000 local poses, corrections interpolated between training cameras",
+  "BRPO_7000": {
+    "psnr": 17.44896042611864,
+    "ssim": 0.6673780173063278,
+    "lpips": 0.4194087795085377
+  },
+  "fixed_camera": {
+    "psnr": 17.513264179229736,
+    "ssim": 0.6365536645054817,
+    "lpips": 0.3549247641530302
+  },
+  "joint_fixed": {
+    "psnr": 17.580733,
+    "ssim": 0.644984,
+    "lpips": 0.351047
+  },
+  "joint_refresh": null,
+  "sources": {
+    "fixed_camera": "Archive output from kitti07_mast3r_ours19_20261124/result.json; BRPO paired frame wins for PSNR/SSIM/LPIPS: 98/62/180",
+    "joint_fixed": "Archived scoring output local_shared, six decimal places",
+    "joint_refresh": "Local-pose scores not recovered. Other camera protocols are not substituted."
+  }
+}

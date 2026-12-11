@@ -1,0 +1,4 @@
+role,scene,test_frames,psnr,ssim,lpips,ate_rmse,rotation_mean_deg,registered,input_frames,registration_coverage,gt_units
+vggt_omega,dl3dv-2,10,21.65181603440879,0.6944302320480347,0.20316437482833863,0.015261798246465817,0.3131374613449557,296,296,1.0,supplied course GT translation units; no cross-dataset averaging of ATE
+vggt_omega,re10k-1,9,18.681290179768492,0.6663243704371982,0.11399309088786443,0.009519987717763552,1.00644540153651,270,270,1.0,supplied course GT translation units; no cross-dataset averaging of ATE
+vggt_omega,waymo-405841,19,16.319655614984736,0.6233504069478888,0.5523214559806021,0.8127386982673113,2.467164136251511,180,180,1.0,supplied course GT translation units; no cross-dataset averaging of ATE

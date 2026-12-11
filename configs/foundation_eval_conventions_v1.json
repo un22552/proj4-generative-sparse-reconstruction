@@ -1,0 +1,17 @@
+{
+  "waymo-405841": {
+    "selected_direction": "c2w",
+    "selected_quaternion_layout": "matrix",
+    "source": "reports/part12_evaluation_20261104/waymo-405841_convention.json"
+  },
+  "dl3dv-2": {
+    "selected_direction": "c2w",
+    "selected_quaternion_layout": "xyzw",
+    "source": "reports/part12_evaluation_20261104/dl3dv-2_convention.json"
+  },
+  "re10k-1": {
+    "selected_direction": "c2w",
+    "selected_quaternion_layout": "xyzw",
+    "source": "reports/part12_evaluation_20261104/re10k-1_convention.json"
+  }
+}
