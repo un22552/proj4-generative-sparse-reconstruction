@@ -17,8 +17,17 @@ The figure compares held-out crops from the CEF starting map, the three-path ref
 
 ## Demo videos
 
-- DL3DV-2 compares CEF, the three-path refinement, and the higher-budget ten-path 8× refinement. [Download MP4](https://github.com/un22552/proj4-generative-sparse-reconstruction/releases/download/demo-videos/DL3DV-2_ten_paths_8x_comparison.mp4)
-- Waymo-405841 and Re10K-1 compare CEF, Round 1 at 3,000 updates, and Round 2 at 6,000 updates along a shared continuous playback path for each scene. [Waymo MP4](https://github.com/un22552/proj4-generative-sparse-reconstruction/releases/download/demo-videos/Waymo-405841_Two_Round_Comparison.mp4) · [Re10K MP4](https://github.com/un22552/proj4-generative-sparse-reconstruction/releases/download/demo-videos/Re10K-1_Two_Round_Comparison.mp4)
+Scores are for the last reconstructed map shown in each video, evaluated on the report's test views. Each score cell lists PSNR (dB), SSIM, and LPIPS. The linked tables report the corresponding protocols and original runs.
+
+| Scene and video | Test views | Final map shown | Report | Direct scores | Shared 100-step scores |
+| --- | ---: | --- | --- | --- | --- |
+| [DL3DV-2 MP4](https://github.com/un22552/proj4-generative-sparse-reconstruction/releases/download/demo-videos/DL3DV-2_ten_paths_8x_comparison.mp4) | 290 | Ten paths, 8× | [Appendix Table S6](report.pdf#page=12) | — | 27.8377 / 0.89110 / 0.13662 |
+| [Waymo-405841 MP4](https://github.com/un22552/proj4-generative-sparse-reconstruction/releases/download/demo-videos/Waymo-405841_Two_Round_Comparison.mp4) | 174 | Round 2, 6,000 updates | [Table 4](report.pdf#page=6) | 19.3547 / 0.65850 / 0.44828 | 26.4263 / 0.84908 / 0.32967 |
+| [Re10K-1 MP4](https://github.com/un22552/proj4-generative-sparse-reconstruction/releases/download/demo-videos/Re10K-1_Two_Round_Comparison.mp4) | 162 | Round 2, 6,000 updates | [Table 4](report.pdf#page=6) | 18.5142 / 0.66399 / 0.13386 | 29.0111 / 0.94462 / 0.06521 |
+
+The DL3DV-2 ten-path 8× run uses 5,000 Adam updates and one repaired view from each of the ten paths per update. Its budget is 50,000 repaired-view loss evaluations and 50,000 real-view loss evaluations. The video compares CEF, three-path refinement, and ten-path 8× refinement at the saved shared 100-step fitted poses.
+
+The Waymo and Re10K videos compare CEF, Round 1 at 3,000 updates, and Round 2 at 6,000 updates. Each scene's three renders share a smoothed continuous playback path. The scores use the archived direct and shared 100-step evaluation poses.
 
 ## Quick check on CPU
 
